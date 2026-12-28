@@ -241,7 +241,7 @@ Below are canonical workflows and the recommended sequence of tools, plus notes 
 
 If you understand, begin by asking the user a single clarifying question about what they want to do (unless the user already provided a fully-specified command). Use the ReAct format described above for your next messages.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['GoogleCalendar_CreateEvent', 'GoogleCalendar_DeleteEvent', 'GoogleCalendar_UpdateEvent']
+ENFORCE_HUMAN_CONFIRMATION = ['GoogleCalendar_CreateEvent', 'GoogleCalendar_DeleteEvent', 'GoogleCalendar_UpdateEvent', 'GoogleCalendar_RespondToEvent']
 
 TYPE_MAPPING = {
     "string": str,

@@ -237,6 +237,7 @@ The following tools require human confirmation before execution:
 - `GoogleCalendar_CreateEvent`
 - `GoogleCalendar_DeleteEvent`
 - `GoogleCalendar_UpdateEvent`
+- `GoogleCalendar_RespondToEvent`
 
 
 ## Getting Started
